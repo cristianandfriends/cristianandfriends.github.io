@@ -3,7 +3,7 @@ title: "Under construction, coming soon!"
 description: "Consectetur adipiscing elit"
 pubDate: 2026-10-18
 tags: ["placeholder", "cities"]
-draft: false
+draft: true
 ---
 
 Sed ut perspiciatis unde omnis iste natus error sit voluptatem accusantium doloremque laudantium, totam rem aperiam, eaque ipsa quae ab illo inventore veritatis et quasi architecto beatae vitae dicta sunt explicabo.

@@ -3,7 +3,7 @@ title: "Under construction, coming soon!"
 description: "Lorem ipsum dolor sit amet"
 pubDate: 2026-11-02
 tags: ["placeholder", "systems"]
-draft: false
+draft: true
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer posuere erat a ante venenatis dapibus posuere velit aliquet. Cras mattis consectetur purus sit amet fermentum. Donec ullamcorper nulla non metus auctor fringilla.

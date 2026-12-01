@@ -3,7 +3,7 @@ title: "Under construction, coming soon!"
 description: "Tempor incididunt with equations"
 pubDate: 2026-09-07
 tags: ["placeholder", "math"]
-draft: false
+draft: true
 ---
 
 Lorem ipsum dolor sit amet, consectetur adipiscing elit. This note exists to test the math pipeline. Inline expressions such as $f_\theta(x)$, $x \in \mathbb{R}^d$, and $O(n \log n)$ should render at build time without any client-side JavaScript.
